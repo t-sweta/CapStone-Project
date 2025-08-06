@@ -1,0 +1,9 @@
+Model Evaluation Metrics:
+Accuracy : 0.6633
+Precision: 0.6373
+Recall   : 0.6842
+F1 Score : 0.6599
+
+Confusion Matrix:
+[[67 37]
+ [30 65]]
